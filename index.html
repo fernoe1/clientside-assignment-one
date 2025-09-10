@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+
+    <!-- Main style -->
+    <style>
+
+        :root {
+            --babyblue: #E7F2F8;
+            --aquamarine: #74BDCB;
+        }
+
+        body {
+            background-color: var(--babyblue);
+        }
+
+        .layout {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: 'Helvetica';
+        }
+
+        .layout--menu {
+            width: 15%;
+            border-right: 4px solid var(--aquamarine);
+            border-bottom: 4px solid var(--aquamarine);
+        }
+
+        .layout--content {
+            border-bottom: 4px solid var(--aquamarine);
+            padding-left: 20px;
+        }
+
+        /* To remove the line of the last row */
+        .layout tr:last-child .layout--content {
+            border-bottom: none;
+        }
+        .layout tr:last-child .layout--menu {
+            border-bottom: none;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Main table that is used for layout -->
+    <table class="layout">
+
+        <!-- Step 2 -->
+        <tr>
+            <th class="layout--menu">
+                Me
+            </th>
+            <td class="layout--content">
+                <h1>Temirlan</h1>
+                <h2>SE-2403 (Second course)</h2>
+                <h3>About me</h3>
+                <p>My name is Temirlan. <br> My upbringing is from the city Oral that is located in the West Kazakhstan.</p>
+            </td>
+        </tr>
+
+        <!-- Step 3 -->
+         <tr>
+            <th class="layout--menu">
+                Lists
+            </th>
+            <td class="layout--content">
+                <ol>
+                    <li>Calisthentics</li>
+                    <li>Running</li>
+                    <li>Programming</li>
+                </ol>
+
+                <ul>
+                    <li><a href="https://www.youtube.com/">Youtube</a></li>
+                    <li><a href="http://discord.com/">Discord</a></li>
+                    <li><a href="https://www.canva.com/">Canva</a></li>
+                </ul>
+            </td>
+         </tr>
+
+         <!-- Step 4-->
+         <tr>
+            <th class="layout--menu">
+                Image
+            </th>
+            <td class="layout--content">
+                <img style="width: 400px; padding: 20px 0;" src="./img.jpg" />
+            </td>
+         </tr>
+
+         <!-- Step 5 --> 
+          <tr>
+            <th class="layout--menu">
+                Button
+            </th>
+            <td class="layout--content">
+                <button style="margin: 20px 0;">Click Me</button>
+            </td>
+          </tr>
+
+        <!-- Step 6 -->
+        <tr>
+            <th class="layout--menu">
+                Tables
+            </th>
+            <td class="layout--content">
+                <table>
+                    <tr>
+                        <th>Subject</th> <th>Day</th> <th>Time</th>
+                    </tr>
+
+                    <tr>
+                        <th>Design and Analysis of Algorithms</th> <td>Monday</td> <td>14:00-15:50</td>
+                    </tr>
+
+                    <tr>
+                        <th>Introduction to Finance</th> <td>Monday</td> <td>18:00-18:50</td>
+                    </tr>
+
+                    <tr>
+                        <th>Operation Systems</th> <td>Tuesday</td> <td>8:00-9:50</td>
+                    </tr>
+
+                    <tr>
+                        <th>Russian Language 1</th> <td>Tuesday</td> <td>14:00-15:50</td>
+                    </tr>
+
+                    <tr>
+                        <th>WEB Technologies 1</th> <td>Tuesday</td> <td>18:00-18:50</td>
+                    </tr>
+
+                    <tr>
+                        <th>Introduction to Finance</th> <td>Wednesday</td> <td>17:00-18:50</td>
+                    </tr>
+
+                    <tr>
+                        <th>Operation Systems</th> <td>Thursday</td> <td>8:00-8:50</td>
+                    </tr>
+
+                    <tr>
+                        <th>Design and Analysis of Algorithms</th> <td>Thursday</td> <td>14:00-14:50</td> 
+                    </tr>
+
+                    <tr>
+                        <th>WEB Technologies 1</th> <td>Thursday</td> <td>15:00-16:50</td>
+                    </tr>
+
+                    <tr>
+                        <th>Design and Analysis of Algorithms</th> <td>Friday</td> <td>17:00-18:50</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- Step 8 -->
+        <tr>
+            <th class="layout--menu">
+                Emojis
+            </th>
+            <td class="layout--content">
+                🔥🔥🔥
+            </td>
+        </tr>
+
+        <!-- Step 9 -->
+        <tr>
+            <th class="layout--menu">
+                Form
+            </th>
+            <td class="layout--content">
+                <form style="display: flex; flex-direction: column; align-items: center; width: 200px;";>
+                    <label for="name">Name</label>
+                    <input style="margin-bottom: 10px;" id="name" placeholder="e.g. Temirlan" type="text" />
+                    <label for="email">Email</label>
+                    <input style="margin-bottom: 10px;" id="email" placeholder="abc@gmail.com" type="email" />
+                    <label for="color">Color</label>
+                    <input style="margin-bottom: 10px;" id="color" type="color" />
+                    <button type="submit">Submit</button>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
